@@ -1,0 +1,1 @@
+# ALBELUCI - file di installazione
