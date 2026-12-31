@@ -1,10 +1,10 @@
 {
-  "version": "0.1.68",
-  "pub_date": "2026-12-31T00:18:34.847Z",
+  "version": "0.1.69",
+  "pub_date": "2026-12-31T07:30:37.104Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbFhaQnlKa3NlbisxL2ZFM2N3QzN2UFY0SkZwMVB1VjNlelpXK0VIV0dzRXhTMUcyeVUwZE95T2ZZVTRJZG5vejFJTGtxeHJlanllbFd0U09CdGcrcXAzVXdaUlNwMmdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Njc2MjU1CWZpbGU6QUxCRUxVQ0kgR2VzdGlvbmFsZV8wLjEuNjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42OApwSHRYK2l0dHltYks3Zy9xWmZxb3NwaHpuQW8rOWpONitVMkN1R0d3dnRWMy9QMUlEQkhOditwQWtEWU9XcUc0aTVRbTZUV1ltcGhmZzVSYkFNM3FDdz09Cg==",
-      "url": "https://github.com/albertoparrucchieri1/ALBELUCI-aggiornamenti/releases/download/v0.1.68/ALBELUCI-0.1.68-Windows-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUbFhaQnlKa3NlbjB4cU91c05jbDRiSVdPSE5KelNLN0JoU0xMZGtBVkYwNlJXcWJWM1UvdHlaczVUN2NGQWRJam8zRUp6WGdnUk92YzdENkNEUXBrZzA1cGxDWTBqbEFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzAxNTY1CWZpbGU6QUxCRUxVQ0kgR2VzdGlvbmFsZV8wLjEuNjlfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMS42OQpJTVhsNEtZMmdVTU9CejhTVFY3Umxha2xZNzN2cjBCMlg4N2dPUUFDZ29Ibm1BaXduRU1TNFM2U1hFanA3V0w1ZzdGTWZRVXdudTdyVjlkZFhjOE1Bdz09Cg==",
+      "url": "https://github.com/albertoparrucchieri1/ALBELUCI-aggiornamenti/releases/download/v0.1.69/ALBELUCI-0.1.69-Windows-x64-setup.exe"
     }
   }
 }
